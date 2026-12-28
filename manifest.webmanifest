@@ -1,0 +1,17 @@
+{
+  "name": "سرّ الحارة",
+  "short_name": "سرّ الحارة",
+  "description": "لعبة تحقيق عربية: امشِ في الحارة، اجمع الأدلة، واكشف الفاعل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#1a120c",
+  "theme_color": "#2b1d12",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
